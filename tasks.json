@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T17:45:30+07:00",
+  "updatedAt": "2026-11-30T01:46:00+07:00",
   "roadmap": [],
   "schedule": [
     {
@@ -236,6 +236,22 @@
       "note": "",
       "doneAt": "2026-11-26T14:54:20+07:00",
       "createdAt": "2026-11-25T02:25:14+07:00"
+    },
+    {
+      "id": "t-20261130-azkh39",
+      "title": "Làm video giữa kỳ môn Thực hành dạy học",
+      "date": "2026-11-30",
+      "time": "11:00",
+      "category": "Học tập",
+      "status": "todo",
+      "important": false,
+      "goal": "",
+      "originalDate": "",
+      "postponed": 0,
+      "link": "",
+      "note": "",
+      "doneAt": "",
+      "createdAt": "2026-11-30T01:46:00+07:00"
     }
   ]
 }
