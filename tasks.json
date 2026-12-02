@@ -243,14 +243,14 @@
       "date": "2026-12-01",
       "time": "12:00",
       "category": "Học tập",
-      "status": "todo",
+      "status": "done",
       "important": false,
       "goal": "",
       "originalDate": "2026-11-30",
       "postponed": 1,
       "link": "",
       "note": "",
-      "doneAt": "",
+      "doneAt": "2026-12-02T15:50:02+07:00",
       "createdAt": "2026-11-30T01:46:00+07:00"
     }
   ]
